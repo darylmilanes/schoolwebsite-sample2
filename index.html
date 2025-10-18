@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BrightSteps Tutorial Center</title>
+  <meta name="description" content="BrightSteps — fun, accessible tutorials for kids. Responsive, accessible, and playful design." />
+
+  <!-- Kids-friendly fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Fredoka+One&family=Nunito:wght@300;600&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Preloader (5 seconds) -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite" aria-label="Loading BrightSteps">
+    <div class="logo-wrap">
+      <img src="logo.png" alt="BrightSteps logo" />
+      <div class="loader-text">BrightSteps</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="logo" aria-hidden="false">
+      <img src="logo.png" alt="BrightSteps logo" />
+      <div>
+        <div class="brand">BrightSteps</div>
+        <div style="font-size:.8rem;color:var(--muted)">Kids Tutorial Center</div>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <button class="nav-link" data-target="#home" aria-controls="home">Home</button>
+      <button class="nav-link" data-target="#programs" aria-controls="programs">Programs</button>
+      <button class="nav-link" data-target="#about" aria-controls="about">About</button>
+      <button class="nav-link" data-target="#contact" aria-controls="contact">Contact</button>
+      <button class="cta" onclick="scrollToSection('#contact')">Enroll Now</button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Home Page (hash navigation) -->
+    <section id="home" class="page enter" tabindex="0" aria-labelledby="home-title">
+      <div class="hero" role="region" aria-label="Welcome section">
+        <div>
+          <h1 id="home-title">Learn, Play, and Grow — Fun Tutorials for Kids</h1>
+          <p>Small groups, playful lessons, and patient teachers. Programs for ages 4 — 12 in reading, math, coding, and creativity.</p>
+
+          <div style="margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap">
+            <button class="btn" onclick="openPrograms()" aria-controls="programs">See Programs</button>
+            <a href="#contact" class="fancy-link" style="padding:.5rem .6rem">Contact Us</a>
+          </div>
+
+          <div style="margin-top:1.25rem">
+            <h3 style="margin:0 0 .5rem 0">Why BrightSteps?</h3>
+            <ul>
+              <li>Play-based learning with measurable progress</li>
+              <li>Accessible classrooms and clear instructions</li>
+              <li>Safe, small groups (max 8 students)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Aside element as requested -->
+        <aside class="panel" aria-labelledby="aside-title">
+          <h4 id="aside-title">Quick Info</h4>
+          <p><strong>Days:</strong> Mon - Fri</p>
+          <p><strong>Hours:</strong> 9:00am - 5:30pm</p>
+          <p><strong>Age range:</strong> 4 — 12 years</p>
+          <p><strong>Contact:</strong> (123) 456‑7890</p>
+
+          <div style="margin-top:.75rem">
+            <div style="display:flex;gap:.5rem;align-items:center">
+              <img src="profile.png" alt="Teacher profile" style="width:48px;height:48px;border-radius:50%;object-fit:cover"/>
+              <div>
+                <div style="font-weight:700">Ms. Ana (Lead Tutor)</div>
+                <div style="font-size:.85rem;color:var(--muted)">8 years experience</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <h2 style="margin-top:.6rem">Popular Programs</h2>
+      <div class="cards" id="programs">
+        <article class="card program-card" aria-labelledby="p1">
+          <div class="img-card" style="height:150px"><img src="image.png" alt="Kids doing activities"/></div>
+          <h3 id="p1">Creative Reading</h3>
+          <p style="color:var(--muted)">Story-based learning to build vocabulary and confidence.</p>
+        </article>
+
+        <article class="card program-card" aria-labelledby="p2">
+          <div class="img-card" style="height:150px"><img src="image.png" alt="Kids coding"/></div>
+          <h3 id="p2">Intro to Coding</h3>
+          <p style="color:var(--muted)">Block-based coding and fun projects for early logic skills.</p>
+        </article>
+
+        <article class="card program-card" aria-labelledby="p3">
+          <div class="img-card" style="height:150px"><img src="image.png" alt="Kids with math games"/></div>
+          <h3 id="p3">Math & Games</h3>
+          <p style="color:var(--muted)">Hands-on math activities to boost numeracy and curiosity.</p>
+        </article>
+      </div>
+
+      <section style="margin-top:1.25rem">
+        <h2>Meet our Tutors</h2>
+        <div class="cards">
+          <div class="card profile-card" role="article">
+            <div class="profile"><img src="profile.png" alt="Teacher Jess profile"/><div><div style="font-weight:700">Jess</div><div style="color:var(--muted)">Art & Literacy</div></div></div>
+            <p style="margin-top:.5rem;color:var(--muted)">Loves storytelling and puppet-based lessons.</p>
+          </div>
+
+          <div class="card profile-card" role="article">
+            <div class="profile"><img src="profile.png" alt="Teacher Marco profile"/><div><div style="font-weight:700">Marco</div><div style="color:var(--muted)">Math & Logic</div></div></div>
+            <p style="margin-top:.5rem;color:var(--muted)">Game-based math to build confidence.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- About / Contact sections (simple single-page hash navigation) -->
+    <section id="about" class="page" tabindex="0" aria-labelledby="about-title">
+      <h2 id="about-title">About BrightSteps</h2>
+      <p>BrightSteps was designed to make learning joyful. We focus on accessible, inclusive teaching and quick wins so kids feel proud.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem">
+        <div class="img-card" style="height:220px"><img src="image.png" alt="classroom"/></div>
+        <div style="align-self:center">
+          <h3>Our approach</h3>
+          <p style="color:var(--muted)">Short lessons, playful practice, clear feedback, and parent-friendly progress notes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="page" tabindex="0" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact & Enrollment</h2>
+      <p style="color:var(--muted)">Fill this quick form and our team will get back within 1 business day.</p>
+
+      <form style="max-width:720px;margin-top:1rem;display:grid;gap:.75rem" onsubmit="event.preventDefault();alert('Thanks! We will contact you.');">
+        <label for="name">Parent / Guardian name</label>
+        <input id="name" name="name" required placeholder="Maria Santos" style="padding:.6rem;border-radius:10px;border:1px solid #e6eef5" />
+
+        <label for="child">Child's name & age</label>
+        <input id="child" name="child" required placeholder="Liam, 6" style="padding:.6rem;border-radius:10px;border:1px solid #e6eef5" />
+
+        <label for="program">Program of interest</label>
+        <select id="program" name="program" class="form-control desktop-only" style="padding:.6rem;border-radius:10px;border:1px solid #e6eef5">
+          <option value="" disabled selected>Choose a program</option>
+          <option>Creative Reading</option>
+          <option>Intro to Coding</option>
+          <option>Math & Games</option>
+        </select>
+
+        <!-- Mobile-only: radio buttons alternative to the select (hidden on desktop) -->
+        <fieldset class="program-radios mobile-only" aria-label="Program options">
+          <legend class="sr-only">Program of interest</legend>
+          <label><input type="radio" name="program" value="Creative Reading"> Creative Reading</label>
+          <label><input type="radio" name="program" value="Intro to Coding"> Intro to Coding</label>
+          <label><input type="radio" name="program" value="Math & Games"> Math & Games</label>
+        </fieldset>
+
+        <button class="cta" type="submit">Send Inquiry</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:0 1rem">
+      <div>© <strong>BrightSteps</strong> — Learning with joy.</div>
+      <div style="color:var(--muted);font-size:.95rem">Accessible • Kid-friendly • Small groups</div>
+    </div>
+  </footer>
+
+  <!-- External script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
